@@ -34,6 +34,8 @@ jobs:
           php-version: ${{ matrix.php }}
           extensions: curl, json, mbstring
           coverage: none
+      - name: Validate composer.json
+        run: composer validate --strict
       - name: Install dependencies
         run: |
           # Laravel 10 and 11 are end-of-life and carry unpatched security advisories; Composer refuses to install

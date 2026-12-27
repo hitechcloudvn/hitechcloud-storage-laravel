@@ -8,15 +8,7 @@ Requirements: PHP 8.2+, Laravel 10, 11 or 12 (Laravel 12 recommended: 10 and 11 
 
 ## Installation
 
-Until the packages are published on Packagist, add the repositories to your application's `composer.json`:
-
-```json
-"repositories": [
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-storage-laravel"},
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-storage-sdk"},
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-]
-```
+The package is on [Packagist](https://packagist.org/packages/hitechcloud/storage-laravel) and is discovered automatically by Laravel:
 
 ```bash
 composer require hitechcloud/storage-laravel:^0.1
