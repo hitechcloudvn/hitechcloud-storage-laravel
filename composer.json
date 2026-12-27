@@ -1,0 +1,57 @@
+{
+    "name": "hitechcloud/storage-laravel",
+    "description": "Laravel integration for the HiTechCloud Storage SDK",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hitechcloud", "storage", "laravel", "sdk"],
+    "homepage": "https://developers.hitechcloud.vn/sdk",
+    "authors": [
+        {"name": "HiTechCloud", "email": "support@hitechcloud.vn"}
+    ],
+    "support": {
+        "issues": "https://github.com/hitechcloudvn/hitechcloud-storage-laravel/issues",
+        "source": "https://github.com/hitechcloudvn/hitechcloud-storage-laravel",
+        "docs": "https://developers.hitechcloud.vn/sdk"
+    },
+    "repositories": [
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-storage-sdk"},
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "hitechcloud/storage-sdk": "^0.1",
+        "hitechcloud/laravel-core": "^0.1",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Storage\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Storage\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HiTechCloud\\Laravel\\Storage\\StorageServiceProvider"
+            ],
+            "aliases": {
+                "HiTechCloudStorage": "HiTechCloud\\Laravel\\Storage\\Facades\\Storage"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
